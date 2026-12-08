@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@theme {
+  --color-navy: #183842;
+  --color-navy2: #365C45;
+  --color-deep: #10272E;
+  --color-mist: #F6F1E8;
+  --color-line: #E7DED2;
+  --color-ink: #27363A;
+  --color-forest: #365C45;
+  --color-forest-soft: #E5EEE7;
+  --color-button-hover: #31543F;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Barlow Condensed", "Inter", sans-serif;
+}
+html { scroll-behavior: smooth; }
+body {
+  color: var(--color-ink);
+  background: #FCFAF6;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+::selection { color: #fff; background: #365C45; }
+.dark {
+  color-scheme: dark;
+  --color-navy: #E4EFEB;
+  --color-navy2: #A0C6A7;
+  --color-deep: #0C1C21;
+  --color-mist: #172B30;
+  --color-line: #314449;
+  --color-ink: #DFE9E5;
+  --color-forest: #A0C6A7;
+  --color-forest-soft: #273D31;
+}
+.dark body { background: #101F24; }
+.dark .bg-white,
+.dark [class~="bg-white/95"] { background-color: #15272C; }
+.dark [class~="bg-white/70"] { background-color: rgb(21 39 44 / 70%); }
+.dark .hover\:bg-button-hover:hover { background-color: #31543F; }
+.dark .bg-navy { background-color: #24434A; }
+.dark [class~="bg-navy/85"] { background-color: rgb(24 56 66 / 85%); }
